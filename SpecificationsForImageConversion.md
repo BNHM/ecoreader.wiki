@@ -1,3 +1,5 @@
+This script was written and provided by Joyce Gross for the original MVZ field notebook portal.
+
 ```
 #!/usr/bin/perl
 #  This script is what was used for the BSCIT/MVZ field notebook page
