@@ -1,3 +1,4 @@
+```
 #!/usr/bin/perl
 #  This script is what was used for the BSCIT/MVZ field notebook page
 # usage:
@@ -138,3 +139,4 @@ sub strip {  ## strip leading & trailing spaces, reduce internal spaces to one
     $foo =~ s/^\s+//g;
     return $foo;
 }
+```
